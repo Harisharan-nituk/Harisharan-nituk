@@ -62,11 +62,20 @@ Backend developer focused on scalable services, collection design, REST APIs, an
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
 </p>
 
-### Featured projects
+### Featured project
+
+**[Engage](https://github.com/Harisharan-nituk/Engage)** · multi-tenant customer engagement platform
+
+Campaigns, journeys, segments, channels, delivery, analytics, and native SDKs.
+
+`Java 21` · `Spring Boot` · `MongoDB` · `React` · `TypeScript`
+
+[Open Engage →](https://github.com/Harisharan-nituk/Engage)
+
+### More projects
 
 | | Project | Stack |
 | --- | --- | --- |
-| 01 | **[Engage](https://github.com/Harisharan-nituk/Engage)** · campaigns, journeys, channels, analytics | Java · Spring Boot · MongoDB · React |
 | 02 | **[Ecommerce / DMart](https://github.com/Harisharan-nituk/Ecommerce)** · admin, seller, and customer dashboards | React · Node.js · MySQL · MongoDB · JWT |
 | 03 | **[VanDurga](https://github.com/Harisharan-nituk/VanDurga-Forest-fire-Detection-)** · forest-fire video classification | Python · ResNet-50 · GRU |
 | 04 | **[Portfolio](https://github.com/Harisharan-nituk/HarisharanPortfolio)** · public site + admin CMS | React · Express · MongoDB |
