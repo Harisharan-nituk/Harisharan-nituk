@@ -2,7 +2,7 @@
 
 Backend Developer with a strong foundation in Java Spring Boot and the MERN stack. I build scalable backend services, design database collections, develop REST APIs, and integrate third-party systems.
 
-- Backend Developer at [Freed](https://github.com/Harisharan-nituk), April 2026 – Present
+- Backend Developer at Freed, April 2026 – Present
 - Software Developer Intern at InsuranceDekho, July 2025 – January 2026
 - B.Tech in Computer Science and Engineering, National Institute of Technology Uttarakhand, 2021 – 2025
 
